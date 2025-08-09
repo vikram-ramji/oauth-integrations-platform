@@ -1,0 +1,7 @@
+fastapi
+httpx
+redis
+python-dotenv
+uvicorn
+kombu
+python-multipart
